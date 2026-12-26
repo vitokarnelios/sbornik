@@ -1,1 +1,1 @@
-vless://76fbf097-5e11-4d39-9cb5-838960308c98@news.zoom.us:2096?type=ws&security=tls&fp=chrome&sni=specialforces.asia&host=specialforces.asia&vcn=specialforces.asia#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://528dbfe8-d8bc-4fc6-b043-7f8997cffbfe@94.247.142.1:443?&security=tls&fp=chrome&sni=fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV&type=ws&headerType=none&host=fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV&path=%2F#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
